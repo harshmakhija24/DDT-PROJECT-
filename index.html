@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wandr — Hidden Places, Found Together</title>
+  <meta name="description" content="Wandr is a community-powered group travel discovery platform. Take a group quiz, set your budget, and discover underrated, safety-verified destinations tailored to your collective vibe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🧭</span>
+        <span class="logo-text">Wandr</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#safety">Safety</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#cta" class="nav-cta">Join Waitlist</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <section id="hero" class="section hero-section">
+    <div class="hero-bg-texture"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">Community-Powered Travel</div>
+      <h1 class="hero-title reveal">Your group. Your vibe.<br /><em>Hidden places, found together.</em></h1>
+      <p class="hero-subtitle reveal">Wandr quizzes your group, learns your collective vibe and budget, then surfaces underrated community-verified spots — with curated stays and experiences built around all of you.</p>
+      <div class="hero-actions reveal">
+        <a href="#cta" id="hero-cta-btn" class="btn btn-primary">Take the Group Quiz</a>
+        <a href="#solution" class="btn btn-ghost">See How It Works ↓</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-chip">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Hidden Spots</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-num">94%</span>
+          <span class="stat-label">Group Satisfaction</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Tourist Traps</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="map-card">
+        <div class="map-pin pin-1">
+          <span>🌿</span>
+          <div class="pin-label">Araku Valley<br /><small>Safety: ★★★★★</small></div>
+        </div>
+        <div class="map-pin pin-2">
+          <span>🏔️</span>
+          <div class="pin-label">Chitkul<br /><small>Safety: ★★★★☆</small></div>
+        </div>
+        <div class="map-pin pin-3">
+          <span>🌊</span>
+          <div class="pin-label">Tarkarli<br /><small>Safety: ★★★★★</small></div>
+        </div>
+        <div class="map-grid">
+          <div class="grid-dot" style="top:15%;left:20%"></div>
+          <div class="grid-dot" style="top:40%;left:60%"></div>
+          <div class="grid-dot" style="top:65%;left:35%"></div>
+          <div class="grid-dot" style="top:25%;left:80%"></div>
+          <div class="grid-dot" style="top:75%;left:70%"></div>
+          <div class="grid-line-h"></div>
+          <div class="grid-line-v"></div>
+        </div>
+        <div class="group-quiz-preview">
+          <div class="quiz-avatar-row">
+            <div class="avatar av1">A</div>
+            <div class="avatar av2">B</div>
+            <div class="avatar av3">C</div>
+            <div class="avatar av4">D</div>
+          </div>
+          <div class="quiz-label">Group quiz in progress…</div>
+          <div class="quiz-progress-bar"><div class="quiz-progress-fill"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- 2. PROBLEM -->
+  <section id="problem" class="section problem-section">
+    <div class="container">
+      <div class="section-label reveal">The Problem</div>
+      <h2 class="section-title reveal">Group travel is <em>broken.</em></h2>
+      <p class="section-sub reveal">Travellers waste hours searching generic platforms that recommend the same overcrowded spots, with no way to align a group's preferences or verify safety.</p>
+      <div class="cards-grid three-col">
+        <div class="pain-card reveal">
+          <div class="pain-icon">🏝️</div>
+          <h3>Overcrowded Spots</h3>
+          <p>Every platform recommends the same viral destinations — overpriced, over-hyped, and stripped of authenticity by mass tourism.</p>
+          <div class="pain-tag">Discovery Problem</div>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pain-icon">🗣️</div>
+          <h3>No Group Consensus</h3>
+          <p>One person ends up deciding for everyone. Preferences clash, compromises are half-hearted, and someone always ends up unhappy.</p>
+          <div class="pain-tag">Coordination Problem</div>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pain-icon">⚠️</div>
+          <h3>Safety Gaps</h3>
+          <p>Unknown destinations lack verified safety data. Travellers rely on outdated reviews or take risks with no reliable information source.</p>
+          <div class="pain-tag">Trust Problem</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SOLUTION -->
+  <section id="solution" class="section solution-section">
+    <div class="container">
+      <div class="section-label reveal">The Solution</div>
+      <h2 class="section-title reveal">From quiz to hidden gem<br /><em>in four steps.</em></h2>
+      <p class="section-sub reveal">Wandr quizzes your group, learns your collective vibe and budget, then surfaces underrated community-verified spots with curated stay and experience options.</p>
+      <div class="flow-steps">
+        <div class="flow-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">📋</div>
+          <h3>Group Quiz</h3>
+          <p>Everyone in your group answers a short personalised quiz. Wandr aggregates all responses into a collective vibe profile.</p>
+        </div>
+        <div class="flow-arrow reveal">→</div>
+        <div class="flow-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon">🤝</div>
+          <h3>Collective Match</h3>
+          <p>Our algorithm finds the sweet spot — destinations that satisfy the most people within your shared budget range.</p>
+        </div>
+        <div class="flow-arrow reveal">→</div>
+        <div class="flow-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon">📍</div>
+          <h3>Spot Results</h3>
+          <p>Browse a curated list of underrated, community-verified destinations — each with a safety score and local character.</p>
+        </div>
+        <div class="flow-arrow reveal">→</div>
+        <div class="flow-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-icon">🏡</div>
+          <h3>Stay & Experience</h3>
+          <p>Choose between BnB or hotel stays, and add local experiences — strawberry farms, pottery, heritage walks, and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AUDIENCE -->
+  <section id="audience" class="section audience-section">
+    <div class="container">
+      <div class="section-label reveal">Who It's For</div>
+      <h2 class="section-title reveal">Built for every kind of group.</h2>
+      <div class="cards-grid three-col">
+        <div class="audience-card reveal">
+          <div class="audience-emoji">💑</div>
+          <h3>Couples</h3>
+          <p>Escape the Instagram-famous spots. Wandr finds intimate, romantic escapes that don't require fighting crowds — and actually match both your tastes.</p>
+          <ul class="audience-tags">
+            <li>Offbeat Stays</li>
+            <li>Private Experiences</li>
+            <li>Curated Itineraries</li>
+          </ul>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-emoji">👨‍👩‍👧‍👦</div>
+          <h3>Families</h3>
+          <p>Safe, kid-friendly spots with verified access info and family-appropriate activities. Balance what parents want with what kids will actually enjoy.</p>
+          <ul class="audience-tags">
+            <li>Safety Verified</li>
+            <li>Family Experiences</li>
+            <li>Budget Optimised</li>
+          </ul>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-emoji">🎉</div>
+          <h3>Friends</h3>
+          <p>Stop letting one person decide for the whole group. Everyone votes, Wandr matches, and you all go somewhere everyone actually wants to be.</p>
+          <ul class="audience-tags">
+            <li>Group Consensus</li>
+            <li>Adventure Options</li>
+            <li>Split-Budget Mode</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FEATURES -->
+  <section id="features" class="section features-section">
+    <div class="container">
+      <div class="section-label reveal">Key Differentiators</div>
+      <h2 class="section-title reveal">Not another travel app.<br /><em>Something genuinely different.</em></h2>
+      <div class="features-grid">
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">🗳️</div>
+          <div class="feature-body">
+            <h3>Group Quiz Matching</h3>
+            <p>Aggregated preference matching across the whole group — not just the loudest voice in the room.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">🚫</div>
+          <div class="feature-body">
+            <h3>Zero Tourist Traps</h3>
+            <p>Only underrated, community-submitted spots. No mainstream destinations, no viral traps.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">🛡️</div>
+          <div class="feature-body">
+            <h3>Safety Score</h3>
+            <p>Every listing carries a verified safety score from our volunteer moderation network.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">🏘️</div>
+          <div class="feature-body">
+            <h3>Community Sourced</h3>
+            <p>Spots are submitted by travellers and locals — not a corporate content team chasing clicks.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">🏨</div>
+          <div class="feature-body">
+            <h3>BnB or Hotel Toggle</h3>
+            <p>Tell Wandr your group's stay preference and get filtered accommodation options instantly.</p>
+          </div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrap">📍</div>
+          <div class="feature-body">
+            <h3>Intra / Inter City Filter</h3>
+            <p>Whether you want a nearby weekend escape or a cross-country journey — filter by travel range.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SAFETY -->
+  <section id="safety" class="section safety-section">
+    <div class="container">
+      <div class="section-label reveal">How Safety Works</div>
+      <h2 class="section-title reveal">Every spot earns its badge.<br /><em>No exceptions.</em></h2>
+      <p class="section-sub reveal">Safety isn't a filter we applied at the end. It's built into how every listing gets published.</p>
+      <div class="safety-pipeline reveal">
+        <div class="pipeline-step">
+          <div class="pipe-icon">✍️</div>
+          <div class="pipe-label">Community<br />Submission</div>
+          <div class="pipe-arrow">▶</div>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipe-icon">🔍</div>
+          <div class="pipe-label">Volunteer<br />Review</div>
+          <div class="pipe-arrow">▶</div>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipe-icon">📊</div>
+          <div class="pipe-label">Safety<br />Scoring</div>
+          <div class="pipe-arrow">▶</div>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipe-icon">✅</div>
+          <div class="pipe-label">Badge<br />Awarded</div>
+          <div class="pipe-arrow">▶</div>
+        </div>
+        <div class="pipeline-step">
+          <div class="pipe-icon">🌍</div>
+          <div class="pipe-label">Goes<br />Live</div>
+        </div>
+      </div>
+      <div class="badge-showcase reveal">
+        <div class="safety-badge">
+          <span class="badge-star">★★★★★</span>
+          <span class="badge-text">Fully Verified</span>
+        </div>
+        <div class="safety-badge medium">
+          <span class="badge-star">★★★★☆</span>
+          <span class="badge-text">Mostly Verified</span>
+        </div>
+        <div class="safety-badge pending">
+          <span class="badge-star">★★★☆☆</span>
+          <span class="badge-text">Under Review</span>
+        </div>
+      </div>
+      <div class="safety-callout reveal">
+        <div class="callout-icon">👥</div>
+        <div class="callout-body">
+          <h4>Powered by Volunteer Moderators</h4>
+          <p>Local travellers and community members donate their time to verify listings. Spots can only go live after passing a structured checklist — accessibility, infrastructure, connectivity, and local safety.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. EXPERIENCE PARTNERS -->
+  <section id="partners" class="section partners-section">
+    <div class="container">
+      <div class="section-label reveal">Experience Partners</div>
+      <h2 class="section-title reveal">Local hosts. Real experiences.<br /><em>Unforgettable moments.</em></h2>
+      <p class="section-sub reveal">Beyond just where to stay — Wandr connects your group with local hosts offering add-on experiences rooted in the destination's culture and land.</p>
+      <div class="experience-grid reveal">
+        <div class="exp-card">
+          <div class="exp-emoji">🍓</div>
+          <h4>Strawberry Farms</h4>
+          <p>Pick, taste, and take home fresh produce with local farmers in the hills.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-emoji">🏺</div>
+          <h4>Pottery Workshops</h4>
+          <p>Hands-on crafting sessions with village artisans who have practiced for generations.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-emoji">🚶</div>
+          <h4>Heritage Walks</h4>
+          <p>Guided walks through historic neighbourhoods, temples, and forgotten ruins.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-emoji">🍳</div>
+          <h4>Cooking Classes</h4>
+          <p>Learn regional recipes from local families inside their own kitchens.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-emoji">🌄</div>
+          <h4>Sunrise Treks</h4>
+          <p>Expert-guided early morning treks to viewpoints most tourists never find.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-emoji">🎨</div>
+          <h4>Folk Art Workshops</h4>
+          <p>Participate in Warli, Madhubani, or Pattachitra painting sessions with local masters.</p>
+        </div>
+      </div>
+      <div class="partner-cta reveal">
+        <div class="partner-cta-text">
+          <h3>Are you a local host or experience curator?</h3>
+          <p>Join Wandr's partner network and reach group travellers who are actively seeking authentic, local experiences — not tourist packages.</p>
+        </div>
+        <a href="#cta" class="btn btn-outline">Become a Partner →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. REVENUE MODEL -->
+  <section id="revenue" class="section revenue-section">
+    <div class="container">
+      <div class="section-label reveal">Revenue Model</div>
+      <h2 class="section-title reveal">Simple. Fair. <em>Aligned with you.</em></h2>
+      <p class="section-sub reveal">We charge 1% of the total trip package value. Experience partners pay a commission on bookings made through Wandr. No hidden fees. No data selling.</p>
+      <div class="revenue-cards reveal">
+        <div class="revenue-card primary-card">
+          <div class="rev-icon">💳</div>
+          <h3>Booking Fee</h3>
+          <p class="rev-percent">1%</p>
+          <p>Of total trip package value, charged only on confirmed bookings. The more value you get, the more we earn — our incentives are aligned.</p>
+          <div class="rev-tag">Core Revenue</div>
+        </div>
+        <div class="revenue-card">
+          <div class="rev-icon">🤝</div>
+          <h3>Partner Commission</h3>
+          <p class="rev-percent">Variable</p>
+          <p>Local experience hosts pay a commission on bookings made through the Wandr platform. Flexible rates based on experience type.</p>
+          <div class="rev-tag">Partner Revenue</div>
+        </div>
+        <div class="revenue-card">
+          <div class="rev-icon">🚫</div>
+          <h3>What We Don't Do</h3>
+          <p class="rev-percent no-fee">$0</p>
+          <p>No listing fees for community moderators. No selling user data. No paywalled discovery. Community volunteers are never charged.</p>
+          <div class="rev-tag anti-tag">Our Promise</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. MARKET OPPORTUNITY -->
+  <section id="market" class="section market-section">
+    <div class="container">
+      <div class="section-label reveal">Market Opportunity</div>
+      <h2 class="section-title reveal">The experiential travel wave<br /><em>is here — and growing fast.</em></h2>
+      <div class="market-stats reveal">
+        <div class="market-stat">
+          <div class="mstat-num">$1.2T</div>
+          <div class="mstat-label">Global experiential tourism market by 2028</div>
+        </div>
+        <div class="market-stat">
+          <div class="mstat-num">68%</div>
+          <div class="mstat-label">of millennials prefer experiences over mainstream sightseeing</div>
+        </div>
+        <div class="market-stat">
+          <div class="mstat-num">3.2×</div>
+          <div class="mstat-label">faster growth in offbeat destinations vs mainstream tourism</div>
+        </div>
+        <div class="market-stat">
+          <div class="mstat-num">82%</div>
+          <div class="mstat-label">of group travellers report difficulty reaching consensus on destinations</div>
+        </div>
+      </div>
+      <div class="market-insight reveal">
+        <div class="insight-icon">💡</div>
+        <p><strong>The gap Wandr fills:</strong> Underrated travel is a massive, underserved market. Existing platforms optimise for volume, not authenticity. Wandr is purpose-built for the traveller who is done with tourist traps — and there are millions of them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CALL TO ACTION -->
+  <section id="cta" class="section cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="section-label">Get Early Access</div>
+        <h2 class="section-title">Be first to discover<br /><em>places worth finding.</em></h2>
+        <p class="section-sub">Join the waitlist and get early access to Wandr when we launch. No spam — just a ping when the hidden gems are ready.</p>
+        <form id="waitlist-form" class="waitlist-form" onsubmit="handleWaitlist(event)">
+          <div class="form-row">
+            <input type="text" id="wl-name" placeholder="Your name" required />
+            <input type="email" id="wl-email" placeholder="Your email" required />
+          </div>
+          <div class="form-row">
+            <select id="wl-type">
+              <option value="" disabled selected>I am a…</option>
+              <option value="traveller">Traveller</option>
+              <option value="volunteer">Volunteer Moderator</option>
+              <option value="host">Local Experience Host</option>
+              <option value="investor">Investor / Partner</option>
+            </select>
+            <button type="submit" id="waitlist-submit-btn" class="btn btn-primary">Join Waitlist →</button>
+          </div>
+        </form>
+        <div id="form-success" class="form-success hidden">
+          <span>🎉</span>
+          <p>You're on the list! We'll reach out when Wandr is ready.</p>
+        </div>
+        <div class="cta-links">
+          <a href="#cta" id="volunteer-link" class="cta-link">🤝 Become a Volunteer Moderator</a>
+          <a href="#cta" id="partner-link" class="cta-link">🌿 List as Experience Partner</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">🧭</span>
+        <span class="logo-text">Wandr</span>
+      </div>
+      <p class="footer-tagline">Your group. Your vibe. Hidden places, found together.</p>
+      <div class="footer-links">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#safety">Safety</a>
+        <a href="#partners">Partners</a>
+        <a href="#cta">Waitlist</a>
+      </div>
+      <p class="footer-copy">© 2025 Wandr. A community-powered travel discovery platform. Built with purpose.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
